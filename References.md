@@ -5,3 +5,4 @@
 https://github.com/infinitered/gluegun
 https://speakerdeck.com/1natsu172/wen-mo-falseduo-ikofalsegoshi-shi-niyuzahurendorinamoziyuruwonpm-publish-kyoto-dot-js16
 https://github.com/palmerhq/tsdx
+https://quramy.github.io/tsjp-resources/#slide=1
